@@ -7,3 +7,6 @@ binding = "DB"
 database_name = "waline"
 database_id = "8d60e42f-c8e8-4f2e-b422-7f280cb6e1b5"
 migrations_dir = "node_modules/@waline/worker/migrations"
+
+[vars]
+REGION_LOOKUP_URL = "https://comment.9vian.com/region-lookup"
